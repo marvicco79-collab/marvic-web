@@ -6,17 +6,18 @@
   <title>MARVIC — Marketing & AI Solutions | Giải pháp Marketing toàn diện</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     /* =========================================================
-       MARVIC WHITE + TECH BLUE DESIGN SYSTEM (v4.0)
+       MARVIC WHITE + TECH BLUE DESIGN SYSTEM (v5.0)
+       Single unified font: Plus Jakarta Sans
        ========================================================= */
     :root {
       --bg-page: #ffffff;
-      --bg-soft: #f6f9fc;
-      --bg-ice: #eef6ff;
+      --bg-soft: #f5f9ff;
+      --bg-ice: #eaf4ff;
       --bg-navy: #07192d;
-      --bg-navy-card: #0c2440;
+      --bg-navy-card: #0c2544;
       --primary: #0284c7;
       --primary-hover: #0369a1;
       --accent: #2563eb;
@@ -26,15 +27,15 @@
       --text-light: #e2e8f0;
       --border-light: rgba(2, 132, 199, 0.16);
       --border-subtle: #e2e8f0;
-      --shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.04);
-      --shadow-md: 0 12px 28px rgba(2, 132, 199, 0.09);
-      --shadow-lg: 0 20px 44px rgba(15, 23, 42, 0.12);
+      --shadow-sm: 0 2px 12px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 14px 32px rgba(2, 132, 199, 0.1);
+      --shadow-lg: 0 22px 48px rgba(15, 23, 42, 0.12);
       --radius-sm: 8px;
       --radius-md: 14px;
-      --radius-lg: 20px;
+      --radius-lg: 22px;
       --radius-pill: 999px;
       --container: 1140px;
-      --transition: all 0.22s cubic-bezier(0.25, 0.8, 0.25, 1);
+      --transition: all 0.24s cubic-bezier(0.25, 0.8, 0.25, 1);
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -44,15 +45,14 @@
       font-size: 15px;
       color: var(--text-main);
       background: var(--bg-page);
-      line-height: 1.62;
+      line-height: 1.65;
     }
     body {
       overflow-x: hidden;
       background-color: var(--bg-page);
       background-image:
-        linear-gradient(to right, rgba(2, 132, 199, 0.035) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(2, 132, 199, 0.035) 1px, transparent 1px);
-      background-size: 32px 32px;
+        radial-gradient(circle at 12% 14%, rgba(56, 189, 248, 0.08) 0%, transparent 42%),
+        radial-gradient(circle at 88% 22%, rgba(37, 99, 235, 0.07) 0%, transparent 45%);
     }
     a { text-decoration: none; color: inherit; transition: var(--transition); cursor: pointer; }
     ul { list-style: none; }
@@ -60,36 +60,34 @@
     .container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 20px; }
 
     /* SPA Page Switching */
-    .page-view { display: none; animation: fadeTech 0.28s ease; }
+    .page-view { display: none; animation: fadeUp 0.3s ease; }
     .page-view.active { display: block; }
-    @keyframes fadeTech {
+    @keyframes fadeUp {
       from { opacity: 0; transform: translateY(8px); }
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* Tech Typography & Badges */
-    .mono-tag {
-      font-family: 'JetBrains Mono', monospace;
+    /* Typography & Badges */
+    .eyebrow {
       display: inline-flex; align-items: center; gap: 7px;
-      padding: 5px 12px; border-radius: var(--radius-pill);
+      padding: 5px 13px; border-radius: var(--radius-pill);
       background: var(--bg-ice); color: var(--primary);
       border: 1px solid rgba(2, 132, 199, 0.2);
-      font-size: 11.5px; font-weight: 600; letter-spacing: 0.02em;
+      font-size: 12px; font-weight: 700; letter-spacing: 0.02em;
       margin-bottom: 12px;
     }
-    .mono-tag--dark {
+    .eyebrow--dark {
       background: rgba(56, 189, 248, 0.14);
       border-color: rgba(56, 189, 248, 0.3);
       color: #7dd3fc;
     }
-    .mono-num { font-family: 'JetBrains Mono', monospace; }
 
     .section-title {
-      font-size: clamp(23px, 2.7vw, 32px);
-      font-weight: 800; line-height: 1.24; letter-spacing: -0.025em;
+      font-size: clamp(24px, 2.8vw, 34px);
+      font-weight: 800; line-height: 1.24; letter-spacing: -0.02em;
       margin-bottom: 12px;
     }
-    .section-desc { font-size: 15px; color: var(--text-muted); max-width: 680px; }
+    .section-desc { font-size: 15px; color: var(--text-muted); max-width: 720px; }
     .text-gradient {
       background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
@@ -104,9 +102,9 @@
     }
     .btn-primary {
       background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
-      color: #fff; box-shadow: 0 6px 18px rgba(2, 132, 199, 0.25);
+      color: #fff; box-shadow: 0 6px 18px rgba(2, 132, 199, 0.24);
     }
-    .btn-primary:hover { filter: brightness(1.06); transform: translateY(-1px); box-shadow: 0 10px 22px rgba(2, 132, 199, 0.32); }
+    .btn-primary:hover { filter: brightness(1.06); transform: translateY(-1px); box-shadow: 0 10px 24px rgba(2, 132, 199, 0.32); }
     .btn-outline { background: #fff; color: var(--text-main); border-color: var(--border-subtle); }
     .btn-outline:hover { border-color: var(--primary); color: var(--primary); background: var(--bg-ice); }
 
@@ -114,13 +112,13 @@
     .site-header { position: sticky; top: 12px; z-index: 999; padding: 0 16px; }
     .nav-pill {
       max-width: var(--container); margin: 0 auto;
-      background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(14px);
+      background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(14px);
       border: 1px solid var(--border-light); border-radius: var(--radius-pill);
       padding: 8px 20px; display: flex; align-items: center; justify-content: space-between;
       box-shadow: var(--shadow-sm);
     }
     .brand-logo { display: flex; align-items: center; gap: 9px; font-weight: 800; font-size: 18px; color: var(--text-main); letter-spacing: -0.02em; }
-    .brand-mark { width: 32px; height: 32px; border-radius: 9px; background: linear-gradient(135deg, var(--primary), var(--bg-navy)); display: grid; place-items: center; }
+    .brand-mark { width: 32px; height: 32px; border-radius: 9px; background: linear-gradient(135deg, var(--primary), var(--bg-navy)); display: grid; place-items: center; flex-shrink: 0; }
     .nav-menu { display: flex; align-items: center; gap: 22px; }
     .nav-item { font-size: 14px; font-weight: 600; color: var(--text-main); padding: 6px 0; }
     .nav-item:hover, .nav-item.active { color: var(--primary); }
@@ -128,7 +126,7 @@
     /* Dropdown */
     .has-dropdown { position: relative; }
     .dropdown-menu {
-      position: absolute; top: 100%; left: -14px; min-width: 260px;
+      position: absolute; top: 100%; left: -14px; min-width: 265px;
       background: #fff; border: 1px solid var(--border-light);
       border-radius: var(--radius-md); padding: 8px; box-shadow: var(--shadow-lg);
       opacity: 0; visibility: hidden; transform: translateY(8px); transition: var(--transition);
@@ -140,9 +138,18 @@
     .dropdown-sub { font-size: 12px; color: var(--text-muted); }
     .mobile-toggle { display: none; background: none; border: none; font-size: 22px; cursor: pointer; color: var(--text-main); }
 
-    /* Layout & Tech Cards */
-    .section { padding: 56px 0; }
-    .section--soft { background: rgba(246, 249, 252, 0.92); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle); }
+    /* Page Banner (cho trang con) */
+    .page-banner {
+      padding: 36px 0;
+      background: linear-gradient(125deg, #07192d 0%, #0b2d52 55%, #0284c7 135%);
+      color: #fff;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.25);
+    }
+    .page-banner .section-desc { color: #dbeafe; }
+
+    /* Sections & Cards */
+    .section { padding: 58px 0; }
+    .section--soft { background: var(--bg-soft); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle); }
     .section--dark { background: var(--bg-navy); color: #fff; }
     .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
     .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
@@ -158,65 +165,96 @@
       transition: var(--transition);
       overflow: hidden;
     }
-    .card::before {
+    .card::after {
       content: "";
-      position: absolute; top: 0; left: 0; right: 0; height: 2px;
-      background: linear-gradient(90deg, var(--primary), var(--cyan));
-      opacity: 0; transition: var(--transition);
+      position: absolute; inset: 0;
+      background: linear-gradient(120deg, transparent 35%, rgba(56, 189, 248, 0.08) 50%, transparent 65%);
+      transform: translateX(-100%);
+      transition: transform 0.65s ease;
+      pointer-events: none;
     }
     .card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: rgba(2, 132, 199, 0.35); }
-    .card:hover::before { opacity: 1; }
-    .card h3 { font-size: 17px; font-weight: 700; margin-bottom: 8px; line-height: 1.35; }
-    .card p { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+    .card:hover::after { transform: translateX(100%); }
+    .card h3 { font-size: 17px; font-weight: 700; margin-bottom: 8px; line-height: 1.38; }
+    .card p { font-size: 14px; color: var(--text-muted); line-height: 1.62; }
 
-    /* Hero Home & Tech Orbit */
-    .hero-home {
-      padding: 46px 0 60px;
-      background: radial-gradient(circle at 82% 24%, rgba(56, 189, 248, 0.14) 0%, rgba(255, 255, 255, 0) 58%);
-    }
-    .hero-wrap { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: center; }
+    /* Hero Home & Smooth Tech Console Visual */
+    .hero-home { padding: 44px 0 58px; }
+    .hero-wrap { display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 34px; align-items: center; }
     .hero-title {
       font-size: clamp(28px, 3.6vw, 42px);
       font-weight: 800; line-height: 1.18; letter-spacing: -0.025em;
       margin-bottom: 14px;
     }
     .hero-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; padding-top: 18px; border-top: 1px solid var(--border-subtle); }
-    .metric-val { font-family: 'JetBrains Mono', monospace; font-size: 20px; font-weight: 700; color: var(--primary); }
+    .metric-val { font-size: 21px; font-weight: 800; color: var(--primary); }
     .metric-lbl { font-size: 12.5px; color: var(--text-muted); margin-top: 2px; }
 
-    .orbit-stage { position: relative; width: 100%; aspect-ratio: 1 / 1; max-width: 360px; margin: 0 auto; display: grid; place-items: center; }
-    .orbit-ring { position: absolute; border-radius: 50%; border: 1px dashed rgba(2, 132, 199, 0.3); animation: spinTech 36s linear infinite; }
-    .ring-1 { width: 92%; height: 92%; }
-    .ring-2 { width: 66%; height: 66%; border-style: solid; border-color: rgba(37, 99, 235, 0.14); animation-direction: reverse; animation-duration: 24s; }
-    .orbit-core {
-      width: 112px; height: 112px; border-radius: 26px;
-      background: linear-gradient(135deg, var(--primary), var(--bg-navy)); color: #fff;
-      display: flex; flex-direction: column; align-items: center; justify-content: center;
-      box-shadow: 0 16px 34px rgba(2, 132, 199, 0.28); z-index: 2;
-      border: 1px solid rgba(125, 211, 252, 0.35);
+    /* Visual Panel thay cho vòng xoay bị đơ */
+    .tech-panel {
+      background: linear-gradient(160deg, #07192d 0%, #0b2a4a 100%);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      color: #fff;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      overflow: hidden;
     }
-    .sat-card {
-      position: absolute; background: #fff; border: 1px solid var(--border-light);
-      padding: 9px 13px; border-radius: 12px; box-shadow: var(--shadow-md);
-      z-index: 3; font-size: 12.5px; font-weight: 700; display: flex; align-items: center; gap: 7px;
-      animation: floatTech 4.5s ease-in-out infinite;
+    .tech-panel::before {
+      content: "";
+      position: absolute; top: -60px; right: -60px;
+      width: 180px; height: 180px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.28), transparent 70%);
+      pointer-events: none;
     }
-    .sat-1 { top: 8%; left: 0%; }
-    .sat-2 { top: 20%; right: -4%; animation-delay: 1.2s; }
-    .sat-3 { bottom: 10%; left: 10%; animation-delay: 2.2s; }
-    .sat-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 8px var(--cyan); }
-    @keyframes spinTech { to { transform: rotate(360deg); } }
-    @keyframes floatTech { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+    .panel-top {
+      display: flex; justify-content: space-between; align-items: center;
+      padding-bottom: 14px; margin-bottom: 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 13px; font-weight: 700;
+    }
+    .live-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 4px 10px; border-radius: var(--radius-pill);
+      background: rgba(56, 189, 248, 0.16); color: #7dd3fc; font-size: 11.5px;
+    }
+    .live-dot {
+      width: 7px; height: 7px; border-radius: 50%; background: #38bdf8;
+      animation: pulseDot 1.8s infinite;
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(1.25); }
+    }
+    .flow-stack { display: grid; gap: 11px; }
+    .flow-node {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(125, 211, 252, 0.16);
+      border-radius: 12px; padding: 12px 14px;
+      transition: var(--transition);
+    }
+    .flow-node:hover {
+      background: rgba(56, 189, 248, 0.14);
+      border-color: rgba(56, 189, 248, 0.45);
+      transform: translateX(4px);
+    }
+    .flow-badge {
+      font-size: 11.5px; font-weight: 700; color: #7dd3fc;
+      background: rgba(2, 132, 199, 0.28); padding: 4px 9px; border-radius: 8px;
+      white-space: nowrap;
+    }
 
     /* Mockups & Chatbot */
     .serp-mock { background: #fff; border: 1px solid var(--border-light); border-radius: 14px; padding: 18px; box-shadow: var(--shadow-md); }
     .serp-bar { background: var(--bg-soft); padding: 9px 14px; border-radius: 99px; font-size: 12.5px; display: flex; justify-content: space-between; margin-bottom: 12px; font-weight: 600; border: 1px solid var(--border-subtle); }
-    .serp-ad { padding: 13px; border-radius: 10px; background: var(--bg-ice); border: 1px solid rgba(2, 132, 199, 0.25); }
+    .serp-ad { padding: 14px; border-radius: 10px; background: var(--bg-ice); border: 1px solid rgba(2, 132, 199, 0.25); }
 
     .chat-box { background: #fff; border: 1px solid var(--border-light); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow-lg); }
     .chat-header { background: #09213c; color: #fff; padding: 12px 16px; font-weight: 700; font-size: 13px; display: flex; justify-content: space-between; border-bottom: 1px solid rgba(56, 189, 248, 0.2); }
-    .chat-body { padding: 14px; height: 220px; overflow-y: auto; display: flex; flex-direction: column; gap: 9px; background: var(--bg-soft); }
-    .msg { max-width: 84%; padding: 9px 13px; border-radius: 12px; font-size: 13px; line-height: 1.45; }
+    .chat-body { padding: 14px; height: 225px; overflow-y: auto; display: flex; flex-direction: column; gap: 9px; background: var(--bg-soft); }
+    .msg { max-width: 84%; padding: 9px 13px; border-radius: 12px; font-size: 13px; line-height: 1.48; }
     .msg-bot { background: #fff; border: 1px solid var(--border-subtle); align-self: flex-start; }
     .msg-user { background: linear-gradient(135deg, var(--primary), var(--accent)); color: #fff; align-self: flex-end; }
     .chat-quick { padding: 9px 12px; border-top: 1px solid var(--border-subtle); display: flex; flex-wrap: wrap; gap: 6px; background: #fff; }
@@ -228,7 +266,7 @@
     .filter-btn { padding: 7px 15px; border-radius: 99px; border: 1px solid var(--border-subtle); background: #fff; font-weight: 600; font-size: 13px; cursor: pointer; }
     .filter-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
     .blog-row { display: grid; grid-template-columns: 52px 1fr auto; gap: 16px; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--border-subtle); }
-    .blog-num { font-family: 'JetBrains Mono', monospace; font-size: 18px; font-weight: 700; color: var(--primary); opacity: 0.7; }
+    .blog-num { font-size: 18px; font-weight: 800; color: var(--primary); opacity: 0.75; }
 
     /* Q&A Accordion */
     .qa-list { display: grid; gap: 10px; }
@@ -240,7 +278,7 @@
       cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 12px;
     }
     .qa-btn:hover { background: var(--bg-soft); color: var(--primary); }
-    .qa-icon { font-family: 'JetBrains Mono', monospace; font-size: 16px; color: var(--primary); flex-shrink: 0; }
+    .qa-icon { font-size: 17px; font-weight: 700; color: var(--primary); flex-shrink: 0; }
     .qa-body { display: none; padding: 10px 18px 15px; font-size: 14px; color: var(--text-muted); line-height: 1.62; border-top: 1px dashed rgba(2, 132, 199, 0.16); }
     .qa-item.active .qa-body { display: block; }
 
@@ -254,15 +292,15 @@
     .lead-form { background: #fff; padding: 22px; border-radius: var(--radius-md); color: var(--text-main); display: grid; gap: 10px; }
     .form-control { width: 100%; padding: 10px 13px; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); font-family: inherit; font-size: 14px; }
     .form-control:focus { outline: none; border-color: var(--primary); }
-    .site-footer { background: var(--bg-navy); color: var(--text-light); padding: 48px 0 24px; border-top: 1px solid rgba(255,255,255,0.08); }
+    .site-footer { background: var(--bg-navy); color: var(--text-light); padding: 48px 0 88px; border-top: 1px solid rgba(255,255,255,0.08); }
     .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.2fr; gap: 28px; padding-bottom: 28px; border-bottom: 1px solid rgba(255,255,255,0.1); }
-    .footer-title { font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 700; color: #fff; margin-bottom: 12px; letter-spacing: 0.05em; }
+    .footer-title { font-size: 12.5px; font-weight: 700; color: #fff; margin-bottom: 12px; letter-spacing: 0.05em; }
     .footer-links li { margin-bottom: 8px; font-size: 13.5px; color: #cbd5e1; }
     .footer-links a:hover { color: #7dd3fc; }
     .footer-bottom { padding-top: 18px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 12.5px; color: #94a3b8; }
 
-    /* Floating CTA */
-    .floating-cta { position: fixed; right: 18px; bottom: 22px; z-index: 998; display: flex; flex-direction: column; gap: 8px; }
+    /* Floating CTA (chừa khoảng thoáng tránh chạm footer) */
+    .floating-cta { position: fixed; right: 18px; bottom: 18px; z-index: 998; display: flex; flex-direction: column; gap: 8px; }
     .cta-btn {
       display: flex; align-items: center; gap: 7px; padding: 9px 14px;
       border-radius: var(--radius-pill); color: #fff; font-weight: 600; font-size: 13px;
@@ -279,6 +317,7 @@
     }
     @media (max-width: 768px) {
       body { padding-bottom: 64px; }
+      .site-footer { padding-bottom: 32px; }
       .mobile-toggle { display: block; }
       .nav-menu {
         position: fixed; top: 68px; left: 16px; right: 16px;
@@ -337,7 +376,7 @@
     <section class="hero-home">
       <div class="container hero-wrap">
         <div>
-          <span class="mono-tag">// MARVIC · MARKETING & AI SOLUTIONS</span>
+          <span class="eyebrow">MARVIC · MARKETING & AI SOLUTIONS</span>
           <h1 class="hero-title">Giải pháp Marketing toàn diện, <span class="text-gradient">vận hành bằng AI.</span></h1>
           <p class="section-desc">Đồng hành cùng cá nhân kinh doanh và doanh nghiệp xây dựng hệ thống thu hút khách hàng bài bản, đo lường rõ ràng và tối ưu chi phí theo từng giai đoạn tăng trưởng.</p>
           <div style="display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0 26px;">
@@ -350,13 +389,35 @@
             <div><div class="metric-val">100%</div><div class="metric-lbl">Minh bạch số liệu & KPI</div></div>
           </div>
         </div>
-        <div class="orbit-stage">
-          <div class="orbit-ring ring-1"></div>
-          <div class="orbit-ring ring-2"></div>
-          <div class="orbit-core"><strong class="mono-num" style="font-size: 17px;">MARVIC</strong><span class="mono-num" style="font-size: 10px; opacity: 0.85;">AI GROWTH</span></div>
-          <div class="sat-card sat-1"><span class="sat-dot"></span> Google & Meta Ads</div>
-          <div class="sat-card sat-2"><span class="sat-dot"></span> AI Marketing & Bot</div>
-          <div class="sat-card sat-3"><span class="sat-dot"></span> SEO & Website CRO</div>
+
+        <div class="tech-panel">
+          <div class="panel-top">
+            <span>Hệ thống tăng trưởng MARVIC</span>
+            <span class="live-pill"><span class="live-dot"></span> AI Growth Ready</span>
+          </div>
+          <div class="flow-stack">
+            <a onclick="goPage('google-ads')" class="flow-node">
+              <div>
+                <div style="font-weight: 700; font-size: 14px;">Thu hút khách hàng chủ động</div>
+                <div style="font-size: 12.5px; color: #cbd5e1;">Google Search, Shopping & Facebook Ads</div>
+              </div>
+              <span class="flow-badge">Ads & Lead</span>
+            </a>
+            <a onclick="goPage('web-design')" class="flow-node">
+              <div>
+                <div style="font-weight: 700; font-size: 14px;">Giữ chân & chuyển đổi trên Web/SEO</div>
+                <div style="font-size: 12.5px; color: #cbd5e1;">Landing Page chuẩn CRO & cụm nội dung SEO</div>
+              </div>
+              <span class="flow-badge">SEO & Web</span>
+            </a>
+            <a onclick="goPage('ai')" class="flow-node">
+              <div>
+                <div style="font-weight: 700; font-size: 14px;">Tự động hóa tư vấn & nội dung bằng AI</div>
+                <div style="font-size: 12.5px; color: #cbd5e1;">AI Chatbot 24/7 & quy trình làm content</div>
+              </div>
+              <span class="flow-badge">AI 24/7</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -364,7 +425,7 @@
     <!-- VÌ SAO CẦN CHẠY QUẢNG CÁO & LỢI ÍCH -->
     <section class="section section--soft">
       <div class="container">
-        <span class="mono-tag">// VÌ SAO CẦN CHẠY QUẢNG CÁO?</span>
+        <span class="eyebrow">VÌ SAO CẦN CHẠY QUẢNG CÁO?</span>
         <h2 class="section-title">Không chạy quảng cáo, doanh nghiệp mất đi bao nhiêu cơ hội mỗi ngày?</h2>
         <div class="grid-2" style="margin-top: 14px; margin-bottom: 22px;">
           <div class="card">
@@ -379,17 +440,17 @@
 
         <div class="grid-3">
           <div class="card">
-            <span class="mono-tag">LỢI ÍCH 01</span>
+            <span class="eyebrow">Lợi ích 01</span>
             <h3>Tạo dòng khách hàng nhanh & chủ động</h3>
             <p>Khác với SEO cần thời gian tích lũy, Google Ads và Facebook Ads giúp kiểm chứng thị trường và mang về lead/đơn hàng ngay từ tuần đầu triển khai.</p>
           </div>
           <div class="card">
-            <span class="mono-tag">LỢI ÍCH 02</span>
+            <span class="eyebrow">Lợi ích 02</span>
             <h3>Kiểm soát ngân sách & đo lường minh bạch</h3>
             <p>Mọi chi phí đều được theo dõi qua lượt nhấp, chi phí trên mỗi tin nhắn/lead và chất lượng khách hàng thực tế — dễ dàng điều chỉnh ngân sách vào kênh hiệu quả nhất.</p>
           </div>
           <div class="card">
-            <span class="mono-tag">LỢI ÍCH 03</span>
+            <span class="eyebrow">Lợi ích 03</span>
             <h3>Kết hợp SEO & AI để giảm chi phí dài hạn</h3>
             <p>Dùng Ads để tạo đà tăng trưởng ngắn hạn, đồng thời xây SEO và AI Chatbot để tự động hóa tư vấn, giúp chi phí thu hút khách hàng tối ưu dần theo thời gian.</p>
           </div>
@@ -400,7 +461,7 @@
     <!-- HỆ SINH THÁI 4 DỊCH VỤ -->
     <section class="section">
       <div class="container">
-        <span class="mono-tag">// HỆ SINH THÁI DỊCH VỤ</span>
+        <span class="eyebrow">Hệ sinh thái dịch vụ</span>
         <h2 class="section-title">Giải pháp tăng trưởng đồng bộ từ thu hút đến chốt đơn</h2>
         <div class="grid-4" style="margin-top: 20px;">
           <a onclick="goPage('google-ads')" class="card"><h3>Quảng cáo Google Ads</h3><p style="margin-bottom: 12px;">Đón đầu khách hàng chủ động tìm kiếm trên Search, Shopping, YouTube và GDN.</p><span style="color: var(--primary); font-weight: 700; font-size: 13px;">Chi tiết →</span></a>
@@ -414,18 +475,18 @@
     <!-- MARVIC AI FOCUS -->
     <section class="section section--dark">
       <div class="container">
-        <span class="mono-tag mono-tag--dark">// MARVIC AI AUTOMATION</span>
+        <span class="eyebrow eyebrow--dark">MARVIC AI Automation</span>
         <h2 class="section-title">Ứng dụng AI vào Marketing & Chăm sóc khách hàng</h2>
-        <p style="color: #cbd5e1; font-size: 14.5px; max-width: 680px; margin-bottom: 22px;">Giúp đội ngũ tinh gọn tăng tốc sản xuất nội dung, phân tích dữ liệu nhanh hơn và phản hồi khách hàng 24/7 mà không bỏ lỡ tin nhắn ngoài giờ.</p>
+        <p style="color: #cbd5e1; font-size: 14.5px; max-width: 700px; margin-bottom: 22px;">Giúp đội ngũ tinh gọn tăng tốc sản xuất nội dung, phân tích dữ liệu nhanh hơn và phản hồi khách hàng 24/7 mà không bỏ lỡ tin nhắn ngoài giờ.</p>
         <div class="grid-2">
           <div class="card" style="background: var(--bg-navy-card); border-color: rgba(125, 211, 252, 0.16); color: #fff;">
-            <span class="mono-tag mono-tag--dark">01 · AI MARKETING</span>
+            <span class="eyebrow eyebrow--dark">01 · AI Marketing</span>
             <h3 style="color: #fff;">AI hỗ trợ Marketing & Nội dung</h3>
             <p style="color: #cbd5e1; margin-bottom: 16px;">Chuẩn hóa quy trình nghiên cứu từ khóa, lên ý tưởng & viết bài chuẩn thương hiệu, tạo kịch bản video ngắn và tổng hợp báo cáo chiến dịch.</p>
             <a onclick="goPage('ai')" class="btn btn-primary">Tìm hiểu & dùng thử Bot →</a>
           </div>
           <div class="card" style="background: var(--bg-navy-card); border-color: rgba(125, 211, 252, 0.16); color: #fff;">
-            <span class="mono-tag mono-tag--dark">02 · AI CHATBOT 24/7</span>
+            <span class="eyebrow eyebrow--dark">02 · AI Chatbot 24/7</span>
             <h3 style="color: #fff;">AI chăm sóc khách hàng & Chatbot</h3>
             <p style="color: #cbd5e1; margin-bottom: 16px;">Huấn luyện trên tài liệu sản phẩm/dịch vụ riêng của doanh nghiệp, tư vấn tự nhiên, báo giá sơ bộ và ghi nhận thông tin khách tự động.</p>
             <a onclick="goPage('ai')" class="btn btn-primary">Xem chi tiết giải pháp AI →</a>
@@ -438,19 +499,19 @@
     <section class="section">
       <div class="container">
         <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px; margin-bottom: 14px;">
-          <div><span class="mono-tag">// GÓC NHÌN THỰC CHIẾN</span><h2 class="section-title" style="margin-bottom: 0;">Bài viết mới từ MARVIC</h2></div>
+          <div><span class="eyebrow">Góc nhìn thực chiến</span><h2 class="section-title" style="margin-bottom: 0;">Bài viết mới từ MARVIC</h2></div>
           <a onclick="goPage('blog')" class="btn btn-outline">Xem tất cả bài viết →</a>
         </div>
-        <div class="blog-row"><div class="blog-num">01</div><div><span class="mono-num" style="font-size: 11.5px; font-weight: 700; color: var(--primary);">GOOGLE ADS · TỐI ƯU NGÂN SÁCH</span><h3><a onclick="goPage('blog')">Cách lọc từ khóa phủ định giúp giảm 30% chi phí click rác trên Google Search</a></h3></div><a onclick="goPage('blog')" style="font-weight: 600; color: var(--primary); font-size: 13.5px;">Đọc bài →</a></div>
-        <div class="blog-row"><div class="blog-num">02</div><div><span class="mono-num" style="font-size: 11.5px; font-weight: 700; color: var(--primary);">ỨNG DỤNG AI · VẬN HÀNH SME</span><h3><a onclick="goPage('blog')">Xây dựng AI Chatbot tư vấn tự động cho doanh nghiệp nhỏ mà không cần lập trình</a></h3></div><a onclick="goPage('blog')" style="font-weight: 600; color: var(--primary); font-size: 13.5px;">Đọc bài →</a></div>
-        <div class="blog-row"><div class="blog-num">03</div><div><span class="mono-num" style="font-size: 11.5px; font-weight: 700; color: var(--primary);">SEO & WEBSITE · CHUYỂN ĐỔI</span><h3><a onclick="goPage('blog')">5 yếu tố trên Landing Page quyết định khách hàng bấm nút gọi hoặc nhắn Zalo ngay</a></h3></div><a onclick="goPage('blog')" style="font-weight: 600; color: var(--primary); font-size: 13.5px;">Đọc bài →</a></div>
+        <div class="blog-row"><div class="blog-num">01</div><div><span style="font-size: 11.5px; font-weight: 700; color: var(--primary);">GOOGLE ADS · TỐI ƯU NGÂN SÁCH</span><h3><a onclick="goPage('blog')">Cách lọc từ khóa phủ định giúp giảm 30% chi phí click rác trên Google Search</a></h3></div><a onclick="goPage('blog')" style="font-weight: 600; color: var(--primary); font-size: 13.5px;">Đọc bài →</a></div>
+        <div class="blog-row"><div class="blog-num">02</div><div><span style="font-size: 11.5px; font-weight: 700; color: var(--primary);">ỨNG DỤNG AI · VẬN HÀNH SME</span><h3><a onclick="goPage('blog')">Xây dựng AI Chatbot tư vấn tự động cho doanh nghiệp nhỏ mà không cần lập trình</a></h3></div><a onclick="goPage('blog')" style="font-weight: 600; color: var(--primary); font-size: 13.5px;">Đọc bài →</a></div>
+        <div class="blog-row"><div class="blog-num">03</div><div><span style="font-size: 11.5px; font-weight: 700; color: var(--primary);">SEO & WEBSITE · CHUYỂN ĐỔI</span><h3><a onclick="goPage('blog')">5 yếu tố trên Landing Page quyết định khách hàng bấm nút gọi hoặc nhắn Zalo ngay</a></h3></div><a onclick="goPage('blog')" style="font-weight: 600; color: var(--primary); font-size: 13.5px;">Đọc bài →</a></div>
       </div>
     </section>
 
     <!-- Q&A TRANG CHỦ -->
     <section class="section section--soft">
       <div class="container">
-        <span class="mono-tag">// Q&A · CÂU HỎI THƯỜNG GẶP</span>
+        <span class="eyebrow">Q&A · Câu hỏi thường gặp</span>
         <h2 class="section-title">Giải đáp nhanh những băn khoăn trước khi triển khai</h2>
         <div class="qa-list" style="margin-top: 18px;">
           <div class="qa-item active">
@@ -480,55 +541,110 @@
 
   <!-- ==================== 2. TỔNG QUAN DỊCH VỤ ==================== -->
   <main id="page-services" class="page-view">
-    <section class="section section--soft" style="padding-bottom: 32px;">
+    <section class="page-banner">
       <div class="container">
-        <span class="mono-tag">// DỊCH VỤ TẠI MARVIC</span>
-        <h1 class="section-title">Hệ sinh thái 4 dịch vụ cốt lõi giúp doanh nghiệp tăng trưởng thực chất</h1>
+        <span class="eyebrow eyebrow--dark">Dịch vụ tại MARVIC</span>
+        <h1 class="section-title" style="color: #fff;">Hệ sinh thái 4 dịch vụ cốt lõi giúp doanh nghiệp tăng trưởng thực chất</h1>
         <p class="section-desc">Kết hợp linh hoạt giữa kênh tạo chuyển đổi nhanh (Google/Facebook Ads) và nền tảng tăng trưởng bền vững (Website & SEO), hỗ trợ bởi quy trình AI.</p>
       </div>
     </section>
-    <section class="section" style="padding-top: 24px;">
+
+    <section class="section">
       <div class="container grid-2">
-        <div class="card"><span class="mono-tag">01 · PAID SEARCH</span><h3>Quảng cáo Google Ads</h3><p style="margin-bottom: 14px;">Tiếp cận đúng khách hàng đang chủ động tìm kiếm sản phẩm/dịch vụ của bạn trên Google Search, Shopping, YouTube và GDN.</p><a onclick="goPage('google-ads')" class="btn btn-primary">Xem chi tiết Google Ads →</a></div>
-        <div class="card"><span class="mono-tag">02 · SOCIAL ADS</span><h3>Quảng cáo Facebook Ads</h3><p style="margin-bottom: 14px;">Khơi gợi nhu cầu, xây dựng phễu tiếp thị lại và tối ưu chi phí ra tin nhắn/đơn hàng trên hệ sinh thái Meta.</p><a onclick="goPage('facebook-ads')" class="btn btn-primary">Xem chi tiết Facebook Ads →</a></div>
-        <div class="card"><span class="mono-tag">03 · ORGANIC GROWTH</span><h3>Dịch vụ SEO & Nội dung</h3><p style="margin-bottom: 14px;">Đưa website lên nhóm đầu kết quả tìm kiếm tự nhiên với hệ thống nội dung chuyên sâu, tạo nguồn khách ổn định.</p><a onclick="goPage('seo')" class="btn btn-primary">Xem chi tiết Dịch vụ SEO →</a></div>
-        <div class="card"><span class="mono-tag">04 · CONVERSION WEB</span><h3>Thiết kế Website</h3><p style="margin-bottom: 14px;">Xây dựng website hiện đại, tốc độ tải nhanh, chuẩn trải nghiệm di động và sẵn sàng chạy Ads/SEO.</p><a onclick="goPage('web-design')" class="btn btn-primary">Xem chi tiết Thiết kế Web →</a></div>
+        <div class="card">
+          <span class="eyebrow">01 · Paid Search</span>
+          <h3>Quảng cáo Google Ads</h3>
+          <p style="margin-bottom: 10px;">Tiếp cận đúng khách hàng đang chủ động tìm kiếm sản phẩm/dịch vụ của bạn trên Google Search, Shopping, YouTube và GDN.</p>
+          <p style="margin-bottom: 14px; font-size: 13px; color: var(--text-muted);">Phù hợp khi: cần khách có nhu cầu mua ngay, sản phẩm/dịch vụ có lượt tìm kiếm rõ ràng, muốn kiểm soát chuyển đổi theo từ khóa.</p>
+          <a onclick="goPage('google-ads')" class="btn btn-primary">Xem chi tiết Google Ads →</a>
+        </div>
+        <div class="card">
+          <span class="eyebrow">02 · Social Ads</span>
+          <h3>Quảng cáo Facebook Ads</h3>
+          <p style="margin-bottom: 10px;">Khơi gợi nhu cầu, xây dựng phễu tiếp thị lại và tối ưu chi phí ra tin nhắn/đơn hàng trên hệ sinh thái Meta.</p>
+          <p style="margin-bottom: 14px; font-size: 13px; color: var(--text-muted);">Phù hợp khi: ra mắt sản phẩm mới, cần hình ảnh/video trực quan tạo sức hút, tăng tin nhắn tư vấn hoặc bám đuổi khách cũ.</p>
+          <a onclick="goPage('facebook-ads')" class="btn btn-primary">Xem chi tiết Facebook Ads →</a>
+        </div>
+        <div class="card">
+          <span class="eyebrow">03 · Organic Growth</span>
+          <h3>Dịch vụ SEO & Nội dung</h3>
+          <p style="margin-bottom: 10px;">Đưa website lên nhóm đầu kết quả tìm kiếm tự nhiên với hệ thống nội dung chuyên sâu, tạo nguồn khách ổn định.</p>
+          <p style="margin-bottom: 14px; font-size: 13px; color: var(--text-muted);">Phù hợp khi: muốn xây tài sản số lâu dài, giảm dần phụ thuộc ngân sách quảng cáo và tăng uy tín chuyên môn trên Google.</p>
+          <a onclick="goPage('seo')" class="btn btn-primary">Xem chi tiết Dịch vụ SEO →</a>
+        </div>
+        <div class="card">
+          <span class="eyebrow">04 · Conversion Web</span>
+          <h3>Thiết kế Website</h3>
+          <p style="margin-bottom: 10px;">Xây dựng website hiện đại, tốc độ tải nhanh, chuẩn trải nghiệm di động và sẵn sàng chạy Ads/SEO.</p>
+          <p style="margin-bottom: 14px; font-size: 13px; color: var(--text-muted);">Phù hợp khi: cần trang đích nhận khách từ quảng cáo, làm hồ sơ năng lực doanh nghiệp hoặc nâng cấp web cũ chậm/khó chốt đơn.</p>
+          <a onclick="goPage('web-design')" class="btn btn-primary">Xem chi tiết Thiết kế Web →</a>
+        </div>
+      </div>
+
+      <div class="container" style="margin-top: 32px;">
+        <div class="card" style="background: var(--bg-soft);">
+          <h3 style="margin-bottom: 12px;">Gợi ý phối hợp kênh theo mục tiêu thực tế</h3>
+          <div class="grid-3" style="gap: 14px;">
+            <div><strong>Cần ra khách nhanh:</strong> Chạy Google Ads / Facebook Ads kết hợp Landing Page rõ lợi ích và trả lời tin nhắn nhanh.</div>
+            <div><strong>Muốn tối ưu chi phí dài hạn:</strong> Vừa chạy Ads tạo dòng khách hiện tại, vừa làm SEO + cụm bài chuyên sâu cho các tháng sau.</div>
+            <div><strong>Đội ngũ ít người:</strong> Gắn thêm AI Chatbot 24/7 và quy trình AI làm nội dung để giảm tải thao tác lặp lại.</div>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
   <!-- ==================== 3. GOOGLE ADS ==================== -->
   <main id="page-google-ads" class="page-view">
-    <section class="section section--soft">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow eyebrow--dark">Google Ads Performance</span>
+        <h1 class="section-title" style="color: #fff;">Đón đầu khách hàng đang chủ động tìm mua trên Google</h1>
+        <p class="section-desc">Khi khách hàng gõ tìm kiếm đúng vấn đề hoặc dịch vụ, cơ hội chuyển đổi cao hơn nhiều so với tiếp cận thụ động. Chạy Google Ads giúp doanh nghiệp xuất hiện đúng lúc có nhu cầu thật.</p>
+      </div>
+    </section>
+
+    <section class="section">
       <div class="container grid-2" style="align-items: center;">
         <div>
-          <span class="mono-tag">// GOOGLE ADS PERFORMANCE</span>
-          <h1 class="section-title">Đón đầu khách hàng đang chủ động tìm mua trên Google</h1>
-          <p class="section-desc" style="margin-bottom: 14px;">Khi khách hàng gõ tìm kiếm đúng vấn đề hoặc dịch vụ, cơ hội chuyển đổi cao hơn nhiều so với việc tiếp cận thụ động. Chạy Google Ads giúp doanh nghiệp xuất hiện đúng thời điểm có nhu cầu thật.</p>
-          <p class="section-desc" style="margin-bottom: 20px;">MARVIC tối ưu cấu trúc nhóm từ khóa, lọc từ khóa phủ định để tránh click rác và theo dõi chuyển đổi về Hotline, Zalo hoặc Form đăng ký.</p>
+          <h2 class="section-title">Tối ưu từ khóa, lọc click rác & đo chuyển đổi rõ ràng</h2>
+          <p class="section-desc" style="margin-bottom: 14px;">MARVIC chia nhóm từ khóa theo mức độ sẵn sàng mua hàng, cập nhật danh sách từ khóa phủ định để hạn chế lượt nhấp không có nhu cầu và theo dõi các hành động quan trọng như gọi điện, nhắn Zalo hoặc gửi form.</p>
+          <p class="section-desc" style="margin-bottom: 20px;">Nhờ đó, ngân sách được tập trung vào các cụm từ khóa mang lại khách hàng thật thay vì dàn trải kém hiệu quả.</p>
           <a href="#lien-he" class="btn btn-primary">Nhận kế hoạch từ khóa & ngân sách</a>
         </div>
         <div class="serp-mock">
           <div class="serp-bar"><span>🔍 dịch vụ marketing tổng thể uy tín</span><span>✕</span></div>
           <div class="serp-ad">
-            <div class="mono-num" style="font-size: 11px; font-weight: 700; color: var(--primary);">ĐƯỢC TÀI TRỢ · MARVIC</div>
-            <div style="color: #1a0dab; font-weight: 700; font-size: 15px; margin: 4px 0;">MARVIC — Giải Pháp Marketing & AI Thực Chiến Cho SME</div>
-            <p style="font-size: 13px; color: var(--text-muted);">Triển khai Google Ads, SEO & AI Chatbot tối ưu chuyển đổi. Báo cáo minh bạch theo KPI thực tế.</p>
+            <div style="font-size: 11.5px; font-weight: 700; color: var(--primary);">ĐƯỢC TÀI TRỢ · MARVIC</div>
+            <div style="color: #1a0dab; font-weight: 700; font-size: 15.5px; margin: 4px 0;">MARVIC — Giải Pháp Marketing & AI Thực Chiến Cho SME</div>
+            <p style="font-size: 13px; color: var(--text-muted);">Triển khai Google Ads, SEO & AI Chatbot tối ưu chuyển đổi. Báo cáo minh bạch theo KPI thực tế, hỗ trợ tư vấn 1:1.</p>
           </div>
         </div>
       </div>
     </section>
-    <section class="section">
+
+    <section class="section section--soft">
       <div class="container">
         <h2 class="section-title" style="margin-bottom: 18px;">4 Định dạng Google Ads MARVIC triển khai</h2>
         <div class="grid-4">
-          <div class="card"><h3>Google Search</h3><p>Hiển thị ngay top đầu khi khách gõ từ khóa tìm kiếm sản phẩm/dịch vụ.</p></div>
+          <div class="card"><h3>Google Search</h3><p>Hiển thị ngay top đầu khi khách gõ từ khóa tìm kiếm sản phẩm/dịch vụ cụ thể.</p></div>
           <div class="card"><h3>Google Shopping</h3><p>Hiển thị trực quan hình ảnh, giá bán và tên thương hiệu cho ngành bán lẻ.</p></div>
           <div class="card"><h3>YouTube Ads</h3><p>Phủ nhận diện thương hiệu bằng video ngắn đúng nhóm khách hàng mục tiêu.</p></div>
           <div class="card"><h3>Google Display (GDN)</h3><p>Bám đuổi (Remarketing) những khách đã vào website nhưng chưa để lại thông tin.</p></div>
         </div>
 
-        <div class="qa-list" style="margin-top: 32px;">
+        <div class="grid-2" style="margin-top: 24px;">
+          <div class="card">
+            <h3>Checklist tối ưu trước & sau khi chạy Ads</h3>
+            <p>Phân tách từ khóa tìm hiểu thông tin và từ khóa có ý định mua; kiểm tra tốc độ và thông tin trên trang đích; rà soát cụm từ tìm kiếm hàng tuần để thêm từ khóa phủ định.</p>
+          </div>
+          <div class="card">
+            <h3>Ai nên ưu tiên chạy Google Ads?</h3>
+            <p>Doanh nghiệp dịch vụ (B2B, tư vấn, thiết kế, thi công, đào tạo, y tế/thẩm mỹ...) hoặc shop có sản phẩm mà khách thường tìm tên hoặc giải pháp trên Google.</p>
+          </div>
+        </div>
+
+        <div class="qa-list" style="margin-top: 28px;">
           <div class="qa-item active">
             <button class="qa-btn" onclick="toggleQA(this)"><span>Vì sao chạy Google Ads có thể tốn tiền mà vẫn ít khách gọi?</span><span class="qa-icon">−</span></button>
             <div class="qa-body">Thường do dùng từ khóa quá rộng (dính nhiều lượt tìm kiếm tham khảo, xin việc, miễn phí...), không cập nhật danh sách từ khóa phủ định hoặc trang đích thiếu thông tin rõ ràng khiến khách thoát ra ngay.</div>
@@ -544,16 +660,23 @@
 
   <!-- ==================== 4. FACEBOOK ADS ==================== -->
   <main id="page-facebook-ads" class="page-view">
-    <section class="section section--soft">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow eyebrow--dark">Meta & Facebook Performance</span>
+        <h1 class="section-title" style="color: #fff;">Tăng trưởng tin nhắn & đơn hàng chất lượng trên Facebook</h1>
+        <p class="section-desc">Facebook Ads mạnh ở khả năng tiếp cận đúng chân dung khách hàng qua hành vi, sở thích và nội dung trực quan — rất hiệu quả để tạo độ phủ, thu lead và chốt đơn nhanh.</p>
+      </div>
+    </section>
+
+    <section class="section">
       <div class="container grid-2" style="align-items: center;">
         <div>
-          <span class="mono-tag">// META & FACEBOOK PERFORMANCE</span>
-          <h1 class="section-title">Tăng trưởng tin nhắn & đơn hàng chất lượng trên Facebook</h1>
-          <p class="section-desc" style="margin-bottom: 14px;">Facebook Ads mạnh ở khả năng tiếp cận đúng chân dung khách hàng qua hành vi, sở thích và nội dung trực quan — rất hiệu quả để tạo độ phủ, thu lead và chốt đơn nhanh.</p>
-          <p class="section-desc" style="margin-bottom: 20px;">Lợi ích lớn nhất khi chạy Facebook Ads bài bản là kiểm soát được chi phí trên từng tin nhắn/đăng ký, kết hợp tiếp thị lại những người đã tương tác mà chưa mua.</p>
+          <h2 class="section-title">Kết hợp nội dung chạm nhu cầu, tiếp thị lại & phản hồi nhanh</h2>
+          <p class="section-desc" style="margin-bottom: 14px;">Trên Facebook, khách hàng thường dừng lại vì hình ảnh/video rõ ý và đánh trúng vấn đề đang gặp. Khi có người nhắn tin, tốc độ phản hồi và cách dẫn dắt tư vấn quyết định phần lớn khả năng chốt đơn.</p>
+          <p class="section-desc" style="margin-bottom: 20px;">MARVIC giúp thử nghiệm nhiều góc nội dung, tối ưu tệp khách hàng mục tiêu và kết nối AI Chatbot để giữ nhịp tư vấn liên tục.</p>
           <a href="#lien-he" class="btn btn-primary">Tư vấn chiến dịch Facebook Ads</a>
         </div>
-        <div class="card" style="max-width: 410px; margin: 0 auto;">
+        <div class="card" style="max-width: 420px; margin: 0 auto;">
           <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
             <div class="brand-mark" style="width: 32px; height: 32px; color: #fff; font-weight: 800; font-size: 14px;">M</div>
             <div><strong style="font-size: 13.5px;">MARVIC Solutions</strong><div style="font-size: 11px; color: var(--text-muted);">Được tài trợ · 🌐</div></div>
@@ -567,7 +690,8 @@
         </div>
       </div>
     </section>
-    <section class="section">
+
+    <section class="section section--soft">
       <div class="container grid-3">
         <div class="card"><h3>01. Content & Visual Hook</h3><p>Xây dựng thông điệp 3 giây đầu thu hút, thử nghiệm nhiều mẫu hình ảnh/Reels để tìm mẫu có hiệu quả tốt nhất.</p></div>
         <div class="card"><h3>02. Tối ưu tệp & Retargeting</h3><p>Khai thác tệp khách hàng mục tiêu, dữ liệu tương tác và bám đuổi khách đã quan tâm nhưng chưa chốt đơn.</p></div>
@@ -578,44 +702,59 @@
 
   <!-- ==================== 5. DỊCH VỤ SEO ==================== -->
   <main id="page-seo" class="page-view">
-    <section class="section section--soft">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow eyebrow--dark">SEO & Content Strategy</span>
+        <h1 class="section-title" style="color: #fff;">Tăng trưởng khách hàng tự nhiên bền vững trên Google</h1>
+        <p class="section-desc">Quảng cáo dừng là lưu lượng truy cập dừng, còn SEO giúp doanh nghiệp sở hữu nguồn khách hàng tự nhiên liên tục mà không tốn phí cho từng lượt nhấp.</p>
+      </div>
+    </section>
+
+    <section class="section">
       <div class="container grid-2" style="align-items: center;">
         <div>
-          <span class="mono-tag">// SEO & CONTENT STRATEGY</span>
-          <h1 class="section-title">Tăng trưởng khách hàng tự nhiên bền vững trên Google</h1>
-          <p class="section-desc" style="margin-bottom: 14px;">Quảng cáo dừng là lưu lượng truy cập dừng, còn SEO giúp doanh nghiệp sở hữu nguồn khách hàng tự nhiên liên tục mà không tốn phí cho từng lượt nhấp.</p>
-          <p class="section-desc" style="margin-bottom: 20px;">Hệ thống nội dung bài bản còn giúp khách hàng hiểu rõ chuyên môn của bạn trước khi liên hệ, nâng cao tỷ lệ chốt đơn.</p>
+          <h2 class="section-title">Xây nền tảng nội dung chuẩn tìm kiếm & tăng uy tín</h2>
+          <p class="section-desc" style="margin-bottom: 14px;">SEO hiệu quả không chỉ là nhồi từ khóa mà là giải đáp rõ ràng, đầy đủ những câu hỏi khách hàng tìm kiếm ở từng giai đoạn: từ lúc mới nhận diện vấn đề đến khi so sánh lựa chọn.</p>
+          <p class="section-desc" style="margin-bottom: 20px;">Khi kết hợp cấu trúc web chuẩn SEO, cụm bài viết chuyên sâu và lời kêu gọi hành động tự nhiên, website vừa lên hạng vừa tạo ra khách hàng liên hệ thực tế.</p>
           <a href="#lien-he" class="btn btn-primary">Nhận Audit SEO Website miễn phí</a>
         </div>
         <div class="card">
           <div style="font-weight: 700; margin-bottom: 12px; color: var(--primary); font-size: 14px;">📊 Chỉ số tăng trưởng từ khóa & Organic</div>
           <div style="display: grid; gap: 8px; font-size: 13px;">
-            <div style="display: flex; justify-content: space-between; padding: 9px 12px; background: var(--bg-soft); border-radius: 8px;"><span>Từ khóa dịch vụ chính</span><strong class="mono-num" style="color: var(--primary);">Top 1 – 3 ▲</strong></div>
-            <div style="display: flex; justify-content: space-between; padding: 9px 12px; background: var(--bg-soft); border-radius: 8px;"><span>Từ khóa giải pháp & báo giá</span><strong class="mono-num" style="color: var(--primary);">Top 2 – 5 ▲</strong></div>
-            <div style="display: flex; justify-content: space-between; padding: 9px 12px; background: var(--bg-soft); border-radius: 8px;"><span>Traffic tự nhiên hàng tháng</span><strong class="mono-num" style="color: var(--primary);">+240% YoY</strong></div>
+            <div style="display: flex; justify-content: space-between; padding: 9px 12px; background: var(--bg-soft); border-radius: 8px;"><span>Từ khóa dịch vụ chính</span><strong style="color: var(--primary);">Top 1 – 3 ▲</strong></div>
+            <div style="display: flex; justify-content: space-between; padding: 9px 12px; background: var(--bg-soft); border-radius: 8px;"><span>Từ khóa giải pháp & báo giá</span><strong style="color: var(--primary);">Top 2 – 5 ▲</strong></div>
+            <div style="display: flex; justify-content: space-between; padding: 9px 12px; background: var(--bg-soft); border-radius: 8px;"><span>Traffic tự nhiên hàng tháng</span><strong style="color: var(--primary);">+240% YoY</strong></div>
           </div>
         </div>
       </div>
     </section>
-    <section class="section">
+
+    <section class="section section--soft">
       <div class="container grid-4">
-        <div class="card"><span class="mono-num" style="font-size: 12px; color: var(--primary); font-weight: 700;">BƯỚC 01</span><h3>Technical Audit</h3><p>Rà soát tốc độ tải, cấu trúc URL, thẻ meta và khả năng lập chỉ mục của Google.</p></div>
-        <div class="card"><span class="mono-num" style="font-size: 12px; color: var(--primary); font-weight: 700;">BƯỚC 02</span><h3>Keyword Mapping</h3><p>Phân nhóm từ khóa theo hành trình mua hàng: tìm hiểu thông tin, so sánh và ra quyết định.</p></div>
-        <div class="card"><span class="mono-num" style="font-size: 12px; color: var(--primary); font-weight: 700;">BƯỚC 03</span><h3>Content Hub</h3><p>Sản xuất nội dung hữu ích, rõ ràng, lồng ghép lời kêu gọi hành động (CTA) hợp lý.</p></div>
-        <div class="card"><span class="mono-num" style="font-size: 12px; color: var(--primary); font-weight: 700;">BƯỚC 04</span><h3>CRO & Authority</h3><p>Củng cố độ tin cậy thương hiệu và tối ưu trải nghiệm đọc để tăng tỷ lệ để lại thông tin.</p></div>
+        <div class="card"><span class="eyebrow">Bước 01</span><h3>Technical Audit</h3><p>Rà soát tốc độ tải, cấu trúc URL, thẻ meta và khả năng lập chỉ mục của Google.</p></div>
+        <div class="card"><span class="eyebrow">Bước 02</span><h3>Keyword Mapping</h3><p>Phân nhóm từ khóa theo hành trình mua hàng: tìm hiểu thông tin, so sánh và ra quyết định.</p></div>
+        <div class="card"><span class="eyebrow">Bước 03</span><h3>Content Hub</h3><p>Sản xuất nội dung hữu ích, rõ ràng, lồng ghép lời kêu gọi hành động (CTA) hợp lý.</p></div>
+        <div class="card"><span class="eyebrow">Bước 04</span><h3>CRO & Authority</h3><p>Củng cố độ tin cậy thương hiệu và tối ưu trải nghiệm đọc để tăng tỷ lệ để lại thông tin.</p></div>
       </div>
     </section>
   </main>
 
   <!-- ==================== 6. THIẾT KẾ WEBSITE ==================== -->
   <main id="page-web-design" class="page-view">
-    <section class="section section--soft">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow eyebrow--dark">Web Design & Conversion</span>
+        <h1 class="section-title" style="color: #fff;">Thiết kế Website hiện đại, tải nhanh và tối ưu tỷ lệ chốt đơn</h1>
+        <p class="section-desc">Website là điểm dừng chân quan trọng đón khách từ Google Ads, Facebook Ads và SEO. Giao diện rõ ràng, tải nhanh và dễ liên hệ giúp giữ chân khách và tăng cơ hội chốt đơn.</p>
+      </div>
+    </section>
+
+    <section class="section">
       <div class="container grid-2" style="align-items: center;">
         <div>
-          <span class="mono-tag">// WEB DESIGN & CONVERSION</span>
-          <h1 class="section-title">Thiết kế Website hiện đại, tải nhanh và tối ưu tỷ lệ chốt đơn</h1>
-          <p class="section-desc" style="margin-bottom: 14px;">Website chính là "cửa hàng trung tâm" tiếp nhận khách từ Google Ads, Facebook Ads và SEO. Một trang web chậm hoặc rối bố cục sẽ làm hao hụt ngân sách quảng cáo mỗi ngày.</p>
-          <p class="section-desc" style="margin-bottom: 20px;">MARVIC thiết kế website ưu tiên trải nghiệm trên điện thoại, thông tin mạch lạc và nút liên hệ rõ ràng để khách dễ dàng gọi hoặc nhắn tin.</p>
+          <h2 class="section-title">Ưu tiên trải nghiệm di động & đường dẫn liên hệ thuận tiện</h2>
+          <p class="section-desc" style="margin-bottom: 14px;">Phần lớn khách hàng truy cập website qua điện thoại từ quảng cáo hoặc mạng xã hội. Nếu chữ quá nhỏ, bố cục rời rạc hoặc khó tìm nút gọi/nhắn tin, khách sẽ thoát rất nhanh.</p>
+          <p class="section-desc" style="margin-bottom: 20px;">MARVIC sắp xếp thông tin theo mạch logic: lợi ích cốt lõi → giải pháp/dịch vụ → minh chứng uy tín → nút liên hệ/đăng ký rõ ràng.</p>
           <a href="#lien-he" class="btn btn-primary">Nhận tư vấn mẫu giao diện</a>
         </div>
         <div class="card">
@@ -635,7 +774,8 @@
         </div>
       </div>
     </section>
-    <section class="section">
+
+    <section class="section section--soft">
       <div class="container grid-3">
         <div class="card"><h3>Landing Page Chạy Ads</h3><p>Tập trung làm rõ lợi ích, giải đáp băn khoăn và kêu gọi hành động cho từng chiến dịch sản phẩm/dịch vụ.</p></div>
         <div class="card"><h3>Website Doanh Nghiệp & Dịch Vụ</h3><p>Trình bày đầy đủ năng lực, dịch vụ, kiến thức chuyên ngành và kênh kết nối khách hàng.</p></div>
@@ -646,19 +786,19 @@
 
   <!-- ==================== 7. ỨNG DỤNG AI ==================== -->
   <main id="page-ai" class="page-view">
-    <section class="section section--dark">
+    <section class="page-banner">
       <div class="container grid-2" style="align-items: center;">
         <div>
-          <span class="mono-tag mono-tag--dark">// ỨNG DỤNG AI THỰC CHIẾN</span>
-          <h1 class="section-title">Tự động hóa Marketing & Chăm sóc khách hàng 24/7</h1>
-          <p style="color: #cbd5e1; font-size: 14.5px; margin-bottom: 12px;">Ứng dụng AI đúng chỗ giúp doanh nghiệp nhỏ và vừa giảm tải thao tác lặp lại, giữ tốc độ làm nội dung đều đặn và phản hồi khách hàng kịp thời.</p>
-          <p style="color: #cbd5e1; font-size: 14.5px; margin-bottom: 20px;">Lợi ích thực tế là tiết kiệm thời gian nhân sự, nâng cao trải nghiệm khách hàng ở bước đầu tư vấn và không bỏ sót cơ hội ngoài giờ làm việc.</p>
+          <span class="eyebrow eyebrow--dark">Ứng dụng AI thực chiến</span>
+          <h1 class="section-title" style="color: #fff;">Tự động hóa Marketing & Chăm sóc khách hàng 24/7</h1>
+          <p class="section-desc" style="margin-bottom: 12px;">Ứng dụng AI đúng chỗ giúp doanh nghiệp nhỏ và vừa giảm tải thao tác lặp lại, giữ tốc độ làm nội dung đều đặn và phản hồi khách hàng kịp thời.</p>
+          <p class="section-desc" style="margin-bottom: 20px;">Lợi ích thực tế là tiết kiệm thời gian nhân sự, nâng cao trải nghiệm khách hàng ở bước đầu tư vấn và không bỏ sót cơ hội ngoài giờ làm việc.</p>
           <a href="#lien-he" class="btn btn-primary">Đặt lịch demo giải pháp AI</a>
         </div>
 
         <!-- KHUNG CHAT DEMO BẤM THỬ TRỰC TIẾP -->
         <div class="chat-box" style="color: var(--text-main);">
-          <div class="chat-header"><span>🤖 Trợ lý AI MARVIC (Bấm thử câu hỏi)</span><span class="mono-num" style="color: #7dd3fc; font-size: 12px;">● ONLINE</span></div>
+          <div class="chat-header"><span>🤖 Trợ lý AI MARVIC (Bấm thử câu hỏi)</span><span style="color: #7dd3fc; font-size: 12px;">● ONLINE</span></div>
           <div class="chat-body" id="chat-messages">
             <div class="msg msg-bot">Xin chào! Em là trợ lý AI của <strong>MARVIC</strong>. Anh/chị muốn tìm hiểu giải pháp AI nào cho doanh nghiệp mình ạ?</div>
           </div>
@@ -674,7 +814,7 @@
     <section class="section">
       <div class="container grid-2">
         <div class="card">
-          <span class="mono-tag">GIẢI PHÁP 01</span>
+          <span class="eyebrow">Giải pháp 01</span>
           <h3>AI hỗ trợ Marketing</h3>
           <p style="margin-bottom: 12px;">Xây dựng bộ hướng dẫn & quy trình AI riêng cho thương hiệu:</p>
           <ul style="display: grid; gap: 7px; font-size: 13.5px; color: var(--text-muted);">
@@ -684,7 +824,7 @@
           </ul>
         </div>
         <div class="card">
-          <span class="mono-tag">GIẢI PHÁP 02</span>
+          <span class="eyebrow">Giải pháp 02</span>
           <h3>AI chăm sóc khách hàng & Chatbot</h3>
           <p style="margin-bottom: 12px;">Giữ nhịp tương tác liên tục trên các kênh tiếp nhận khách:</p>
           <ul style="display: grid; gap: 7px; font-size: 13.5px; color: var(--text-muted);">
@@ -694,19 +834,27 @@
           </ul>
         </div>
       </div>
+
+      <div class="container" style="margin-top: 24px;">
+        <div class="card" style="background: var(--bg-soft);">
+          <h3>Quy trình triển khai giải pháp AI cho doanh nghiệp</h3>
+          <p style="margin-top: 6px;">1. Thu thập tài liệu sản phẩm/dịch vụ, bảng giá và các câu hỏi thường gặp → 2. Thiết kế luồng trả lời & quy tắc an toàn thông tin → 3. Gắn thử nghiệm trên kênh thực tế & tinh chỉnh theo phản hồi khách hàng → 4. Bàn giao hướng dẫn vận hành cho đội ngũ.</p>
+        </div>
+      </div>
     </section>
   </main>
 
   <!-- ==================== 8. BLOG TIN TỨC ==================== -->
   <main id="page-blog" class="page-view">
-    <section class="section section--soft" style="padding-bottom: 28px;">
+    <section class="page-banner">
       <div class="container">
-        <span class="mono-tag">// BLOG & KIẾN THỨC THỰC CHIẾN</span>
-        <h1 class="section-title">Chia sẻ kinh nghiệm Marketing, SEO & Ứng dụng AI</h1>
+        <span class="eyebrow eyebrow--dark">Blog & Kiến thức thực chiến</span>
+        <h1 class="section-title" style="color: #fff;">Chia sẻ kinh nghiệm Marketing, SEO & Ứng dụng AI</h1>
         <p class="section-desc">Các bài viết ngắn gọn, dễ áp dụng giúp chủ shop và doanh nghiệp hiểu rõ cách vận hành marketing hiệu quả.</p>
       </div>
     </section>
-    <section class="section" style="padding-top: 20px;">
+
+    <section class="section">
       <div class="container">
         <div class="filter-bar">
           <button class="filter-btn active" onclick="filterBlog('all', this)">Tất cả bài viết</button>
@@ -717,44 +865,44 @@
 
         <div class="grid-3" id="blog-grid">
           <article class="card blog-card" data-cat="ads">
-            <span class="mono-tag">GOOGLE ADS</span>
+            <span class="eyebrow">Google Ads</span>
             <h3>Cách lọc từ khóa phủ định giúp giảm 30% chi phí click rác</h3>
-            <p style="margin-bottom: 12px;">Hướng dẫn đọc báo cáo cụm từ tìm kiếm và loại bỏ truy vấn không có nhu cầu mua hàng thực tế.</p>
+            <p style="margin-bottom: 12px;">Hướng dẫn đọc báo cáo cụm từ tìm kiếm và loại bỏ truy vấn không có nhu cầu mua hàng thực tế, tập trung ngân sách vào từ khóa chuyển đổi.</p>
             <span style="font-size: 13px; font-weight: 700; color: var(--primary);">Đọc chi tiết →</span>
           </article>
 
           <article class="card blog-card" data-cat="ai">
-            <span class="mono-tag">ỨNG DỤNG AI</span>
+            <span class="eyebrow">Ứng dụng AI</span>
             <h3>Xây dựng AI Chatbot tư vấn tự động cho doanh nghiệp nhỏ</h3>
-            <p style="margin-bottom: 12px;">Cách chuẩn bị tài liệu sản phẩm/dịch vụ để bot trả lời sát thực tế và đúng giọng điệu thương hiệu.</p>
+            <p style="margin-bottom: 12px;">Cách chuẩn bị tài liệu sản phẩm/dịch vụ, bảng giá và câu hỏi phổ biến để bot trả lời sát thực tế và đúng giọng điệu thương hiệu.</p>
             <span style="font-size: 13px; font-weight: 700; color: var(--primary);">Đọc chi tiết →</span>
           </article>
 
           <article class="card blog-card" data-cat="seo">
-            <span class="mono-tag">SEO & WEBSITE</span>
+            <span class="eyebrow">SEO & Website</span>
             <h3>5 yếu tố trên Landing Page giúp tăng tỷ lệ nhắn Zalo & gọi điện</h3>
-            <p style="margin-bottom: 12px;">Tối ưu thông điệp đầu trang, bằng chứng uy tín và vị trí nút liên hệ trên màn hình điện thoại.</p>
+            <p style="margin-bottom: 12px;">Tối ưu thông điệp đầu trang, bằng chứng uy tín và vị trí nút liên hệ trên màn hình điện thoại để khách dễ hành động ngay.</p>
             <span style="font-size: 13px; font-weight: 700; color: var(--primary);">Đọc chi tiết →</span>
           </article>
 
           <article class="card blog-card" data-cat="ads">
-            <span class="mono-tag">FACEBOOK ADS</span>
+            <span class="eyebrow">Facebook Ads</span>
             <h3>Cách viết 3 giây đầu cho quảng cáo hình ảnh & video ngắn</h3>
-            <p style="margin-bottom: 12px;">Nêu bật vấn đề khách hàng đang gặp phải ngay từ đầu để tăng mức độ chú ý và tương tác.</p>
+            <p style="margin-bottom: 12px;">Nêu bật vấn đề khách hàng đang gặp phải ngay từ đầu để tăng mức độ chú ý, giữ chân người xem và cải thiện chất lượng lead.</p>
             <span style="font-size: 13px; font-weight: 700; color: var(--primary);">Đọc chi tiết →</span>
           </article>
 
           <article class="card blog-card" data-cat="ai">
-            <span class="mono-tag">AI MARKETING</span>
+            <span class="eyebrow">AI Marketing</span>
             <h3>Quy trình dùng AI lên kế hoạch nội dung tháng nhanh gọn</h3>
-            <p style="margin-bottom: 12px;">Kết hợp chân dung khách hàng với khung nội dung chuẩn để duy trì kênh đều đặn mà không quá tải.</p>
+            <p style="margin-bottom: 12px;">Kết hợp chân dung khách hàng với khung nội dung chuẩn để duy trì kênh đều đặn mà vẫn giữ được dấu ấn riêng của doanh nghiệp.</p>
             <span style="font-size: 13px; font-weight: 700; color: var(--primary);">Đọc chi tiết →</span>
           </article>
 
           <article class="card blog-card" data-cat="seo">
-            <span class="mono-tag">SEO TỔNG THỂ</span>
+            <span class="eyebrow">SEO Tổng thể</span>
             <h3>Xây cụm nội dung (Topic Cluster) giúp SEO bền vững hơn</h3>
-            <p style="margin-bottom: 12px;">Liên kết bài viết tổng quan và bài chuyên sâu để tăng độ phủ từ khóa cho website doanh nghiệp.</p>
+            <p style="margin-bottom: 12px;">Liên kết bài viết tổng quan và bài chuyên sâu theo chủ đề để tăng độ phủ từ khóa và dẫn dắt người đọc về trang dịch vụ.</p>
             <span style="font-size: 13px; font-weight: 700; color: var(--primary);">Đọc chi tiết →</span>
           </article>
         </div>
@@ -767,9 +915,9 @@
     <div class="container">
       <div class="cta-box">
         <div>
-          <span class="mono-tag mono-tag--dark">// BẮT ĐẦU CÙNG MARVIC</span>
+          <span class="eyebrow eyebrow--dark">Bắt đầu cùng MARVIC</span>
           <h2 class="section-title" style="color: #fff;">Nhận đề xuất lộ trình Marketing & AI phù hợp với ngân sách</h2>
-          <p style="color: #cbd5e1; font-size: 14px; margin-bottom: 16px;">Để lại thông tin hoặc kết nối trực tiếp qua Hotline/Zalo <strong class="mono-num">0789.613.619</strong> để được trao đổi 1:1.</p>
+          <p style="color: #cbd5e1; font-size: 14px; margin-bottom: 16px;">Để lại thông tin hoặc kết nối trực tiếp qua Hotline/Zalo <strong>0789.613.619</strong> để được trao đổi 1:1.</p>
           <div style="display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; color: #7dd3fc;">
             <span>✓ Trao đổi & khảo sát hiện trạng</span>
             <span>✓ Đề xuất kênh & ngân sách thực tế</span>
@@ -807,7 +955,7 @@
             </span>
             <div>
               <div>MARVIC</div>
-              <div class="mono-num" style="font-size: 9.5px; letter-spacing: 1.2px; color: #94a3b8; font-weight: 600;">MARKETING & AI SOLUTIONS</div>
+              <div style="font-size: 9.5px; letter-spacing: 1.2px; color: #94a3b8; font-weight: 600;">MARKETING & AI SOLUTIONS</div>
             </div>
           </a>
           <p style="font-size: 13.5px; color: #cbd5e1; line-height: 1.65;">Giải pháp Marketing toàn diện, vận hành bằng AI. Đồng hành cùng cá nhân kinh doanh và doanh nghiệp xây dựng hệ thống marketing hiệu quả.</p>
@@ -831,7 +979,7 @@
         </div>
         <div>
           <div class="footer-title">LIÊN HỆ</div>
-          <ul class="footer-links mono-num">
+          <ul class="footer-links">
             <li><a href="tel:0789613619">📞 0789.613.619</a></li>
             <li><a href="https://zalo.me/0789613619" target="_blank">💬 Zalo: 0789.613.619</a></li>
             <li><a href="mailto:marvic.co79@gmail.com">✉️ marvic.co79@gmail.com</a></li>
